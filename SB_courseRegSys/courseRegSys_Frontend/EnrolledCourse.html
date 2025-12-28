@@ -1,0 +1,41 @@
+
+<html>
+<head>
+    <script type="text/javascript" src="myscript.js"></script>
+    <style>
+        tr{
+            background-color:lightgrey;
+        }
+        th{
+            background-color:grey;
+            width: 150px;
+        }
+        table{
+            margin:auto;
+            margin-top:50px;
+            padding:10px;
+            border-radius:10px;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr >
+            <th>student_id</th>
+            <th>student_name</th>
+            <th>email</th>
+            <th>course_name</th>
+        </tr>
+        <tbody align="center" id="studentTable"></tbody>
+    </table>
+    
+    <script type="text/javascript">
+        window.onload =function(){
+            showAllEnrolledCourses();
+        }
+    </script>
+
+</body>
+
+</html>

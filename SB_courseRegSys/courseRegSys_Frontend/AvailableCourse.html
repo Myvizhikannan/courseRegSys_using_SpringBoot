@@ -1,0 +1,41 @@
+
+<html>
+<head>
+    <script type="text/javascript" src="myscript.js"></script>
+    <style>
+        tr{
+            background-color:lightgrey;
+        }
+        th{
+            background-color:grey;
+            width: 150px;
+        }
+        table{
+            margin:auto;
+            margin-top:50px;
+            padding:10px;
+            border-radius:10px;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr >
+            <th>course_id</th>
+            <th>course_name</th>
+            <th>Trainer</th>
+            <th>duration</th>
+        </tr>
+        <tbody id="coursetable" align="center"></tbody>
+    </table>
+    
+    <script type="text/javascript">
+        window.onload =function(){
+            showAllCourses();
+        }
+    </script>
+
+</body>
+
+</html>
